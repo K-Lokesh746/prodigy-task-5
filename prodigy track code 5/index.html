@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weather — Open-Meteo Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Weather</h1>
+
+    <div class="controls">
+      <input id="search" placeholder="Enter city or place (e.g. London)" />
+      <button id="searchBtn">Search</button>
+      <button id="locBtn">Use my location</button>
+    </div>
+
+    <div id="status" class="status">Ready</div>
+
+    <section id="weather" class="weather hidden">
+      <h2 id="place"></h2>
+      <div class="card">
+        <div class="main">
+          <div id="icon" class="icon">☀️</div>
+          <div>
+            <div id="temp" class="temp">--°C</div>
+            <div id="desc" class="desc">--</div>
+          </div>
+        </div>
+        <div class="details">
+          <div>Wind: <span id="wind">-- m/s</span></div>
+          <div>Time: <span id="time">--</span></div>
+          <div>Timezone: <span id="tz">--</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <small>Data from Open-Meteo (no API key required). Geocoding via Open-Meteo Geocoding API.</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
